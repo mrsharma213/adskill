@@ -133,7 +133,7 @@ export async function saveNewsletterLead(
       ? leadVars
       : {
           source: NEWSLETTER_PRODUCT_SOURCE,
-          signup_page: "https://adskill.nik.co",
+          signup_page: "https://tw.nik.co",
           signup_entry_path: "/",
           signup_placement: "adskill",
           signup_timestamp: lead.timestamp,

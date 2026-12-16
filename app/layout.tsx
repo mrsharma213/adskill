@@ -29,7 +29,7 @@ const mark = localFont({
   preload: false,
 });
 
-const SITE = "https://adskill.nik.co";
+const SITE = "https://tw.nik.co";
 const TITLE = "My ad creative process. Yours free.";
 const DESCRIPTION =
   "A free Grok Bot skill from Nik Sharma for the Triple Whale webinar. The process my bot runs when we make ads.";

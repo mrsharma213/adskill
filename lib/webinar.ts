@@ -3,9 +3,9 @@ export const WEBINAR_GOOGLE =
   encodeURIComponent("Triple Whale webinar with Maxx") +
   "&dates=20261216T180000Z/20261216T190000Z&details=" +
   encodeURIComponent(
-    "Nik Sharma and Maxx. Free DTC ad creative engine skill for Grok Bot. https://adskill.nik.co",
+    "Nik Sharma and Maxx. Free DTC ad creative engine skill for Grok Bot. https://tw.nik.co",
   ) +
   "&location=" +
-  encodeURIComponent("https://adskill.nik.co");
+  encodeURIComponent("https://tw.nik.co");
 
 export const WEBINAR_ICS = "/webinar.ics";

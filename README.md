@@ -1,4 +1,4 @@
-# adskill.nik.co
+# tw.nik.co
 
 One page for the DTC ad creative engine, the free Grok Bot skill from the Triple Whale webinar with Maxx on Wednesday, December 16, 2026, 1 to 2pm ET.
 
@@ -49,7 +49,7 @@ No `DATABASE_URL`. The Sunday list is Sailthru.
 
 `public/share/adskill.png` is the 1200 by 630 share image (paper, the headline, "Free Grok Bot skill", the webinar date).
 
-The page also advertises `https://adskill.nik.co/share/adskill.mp4` (`og:video`, video/mp4, 1200 by 630). That file is not in the repo. Drop it at `public/share/adskill.mp4` when it is ready. Until then the video tags point at a URL that 404s.
+The page also advertises `https://tw.nik.co/share/adskill.mp4` (`og:video`, video/mp4, 1200 by 630). That file is not in the repo. Drop it at `public/share/adskill.mp4` when it is ready. Until then the video tags point at a URL that 404s.
 
 ## Tokens
 
