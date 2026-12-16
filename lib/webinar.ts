@@ -3,7 +3,7 @@ export const WEBINAR_GOOGLE =
   encodeURIComponent("Triple Whale webinar with Maxx") +
   "&dates=20261216T180000Z/20261216T190000Z&details=" +
   encodeURIComponent(
-    "Nik Sharma and Maxx. Free DTC ad creative engine skill for Moby by Triple Whale. https://tw.nik.co",
+    "Nik Sharma and Maxx. Free DTC ad creative engine skill for Moby by Triple Whale. https://tw.nik.co Moby: https://www.triplewhale.com/moby-ai/creative-mode?utm_source=niksharma",
   ) +
   "&location=" +
   encodeURIComponent("https://tw.nik.co");

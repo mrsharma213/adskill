@@ -38,6 +38,8 @@ body {
 }
 
 a { color: inherit; text-underline-offset: 0.18em; }
+.tw-link { color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.18em; }
+.tw-link:hover { text-decoration-thickness: 2px; }
 
 .skip {
   position: absolute;

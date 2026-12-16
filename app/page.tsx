@@ -2,6 +2,7 @@ import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import { SkillGate } from "@/components/skill-gate";
 import { WEBINAR_ICS } from "@/lib/webinar";
+import { MobyLink } from "@/components/moby-link";
 
 // The card shows the real top of the file people download, from name: on.
 const skillLines = readFileSync(join(process.cwd(), "public/dtc-ad-creative-engine/SKILL.md"), "utf8")
@@ -34,14 +35,14 @@ export default function Page() {
       <div className="top">
       <section className="lead" id="get" aria-labelledby="title">
         <p className="dateline">
-          For the Triple Whale webinar with Maxx. <time dateTime="2026-12-16T13:00:00-05:00">Wed, Dec 16, 1pm ET.</time>{" "}
+          For the <MobyLink>Triple Whale</MobyLink> webinar with Maxx. <time dateTime="2026-12-16T13:00:00-05:00">Wed, Dec 16, 1pm ET.</time>{" "}
           <a className="cal-link" href={WEBINAR_ICS} download="triple-whale-webinar.ics">
             Add to calendar
           </a>
         </p>
         <h1 id="title">My ad creative process. Yours free.</h1>
         <p className="lede">
-          This is the skill I run when we make ads, ready for Moby by Triple Whale. It’s free for everyone on the webinar with Maxx. Drop your email and X handle and it’s yours.
+          This is the skill I run when we make ads, ready for <MobyLink>Moby by Triple Whale</MobyLink>. It’s free for everyone on the webinar with Maxx. Drop your email and X handle and it’s yours.
         </p>
         <SkillGate id="hero" />
         <noscript>
@@ -69,13 +70,13 @@ export default function Page() {
 
       <section className="block qa" aria-label="Questions">
         <p>
-          <strong>What’s Moby by Triple Whale?</strong> Triple Whale’s AI agent. You save this as a skill and ask it to make ads.
+          <strong>What’s <MobyLink>Moby by Triple Whale</MobyLink>?</strong> <MobyLink>Triple Whale</MobyLink>’s AI agent. You save this as a skill and ask it to make ads.
         </p>
         <p>
           <strong>Is it free?</strong> Yes. The image or video tool you connect may cost money.
         </p>
         <p>
-          <strong>How do I install it?</strong> Ask Moby by Triple Whale to create a new skill and paste in the file. Then say: make ads for your brand.
+          <strong>How do I install it?</strong> Ask <MobyLink>Moby by Triple Whale</MobyLink> to create a new skill and paste in the file. Then say: make ads for your brand.
         </p>
       </section>
 

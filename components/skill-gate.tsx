@@ -2,6 +2,7 @@
 
 import { useEffect, useId, useRef, useState } from "react";
 import { WEBINAR_GOOGLE, WEBINAR_ICS } from "@/lib/webinar";
+import { MobyLink } from "@/components/moby-link";
 
 const UNLOCKED = "adskill.unlocked";
 const EMAIL = /^[^\s@<>]+@[^\s@<>]+\.[^\s@<>]+$/;
@@ -126,7 +127,7 @@ export function SkillGate({ id, compact = false }: { id: string; compact?: boole
         <p className="success-lead" id={id + "-success-lead"}>
           It’s yours.
         </p>
-        <p>Save it as a new skill in Moby by Triple Whale, then say: make ads for your brand.</p>
+        <p>Save it as a new skill in <MobyLink>Moby by Triple Whale</MobyLink>, then say: make ads for your brand.</p>
         <div className="success-actions">
           <a className="button" href="/dtc-ad-creative-engine/SKILL.md" download="SKILL.md">
             Download SKILL.md
