@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//nik.co//adskill//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:triple-whale-webinar-2026-12-16@adskill.nik.co
+DTSTAMP:20261216T000000Z
+DTSTART:20261216T180000Z
+DTEND:20261216T190000Z
+SUMMARY:Triple Whale webinar with Maxx
+DESCRIPTION:Nik Sharma and Maxx. Free DTC ad creative engine skill for Grok Bot.\nhttps://adskill.nik.co
+URL:https://adskill.nik.co
+LOCATION:https://adskill.nik.co
+END:VEVENT
+END:VCALENDAR
