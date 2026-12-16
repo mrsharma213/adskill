@@ -1,12 +1,13 @@
 import { readFileSync } from "node:fs";
 import { join } from "node:path";
 import { SkillGate } from "@/components/skill-gate";
+import { WEBINAR_ICS } from "@/lib/webinar";
 
-// The card shows the real top of the file people download.
-const skillTop = readFileSync(join(process.cwd(), "public/dtc-ad-creative-engine/SKILL.md"), "utf8")
+// The card shows the real top of the file people download, from name: on.
+const skillLines = readFileSync(join(process.cwd(), "public/dtc-ad-creative-engine/SKILL.md"), "utf8")
   .split("\n")
-  .slice(0, 14)
-  .join("\n");
+  .filter((line) => line.trim() !== "---");
+const skillTop = skillLines.slice(0, 18).join("\n");
 
 const does = [
   "Reads your brand, your offer and your real reviews.",
@@ -30,9 +31,13 @@ export default function Page() {
         </div>
       </header>
 
+      <div className="top">
       <section className="lead" id="get" aria-labelledby="title">
         <p className="dateline">
-          For the Triple Whale webinar with Maxx. <time dateTime="2026-12-16T13:00:00-05:00">Wed, Dec 16, 1pm ET.</time>
+          For the Triple Whale webinar with Maxx. <time dateTime="2026-12-16T13:00:00-05:00">Wed, Dec 16, 1pm ET.</time>{" "}
+          <a className="cal-link" href={WEBINAR_ICS} download="triple-whale-webinar.ics">
+            Add to calendar
+          </a>
         </p>
         <h1 id="title">My ad creative process. Yours free.</h1>
         <p className="lede">
@@ -45,9 +50,12 @@ export default function Page() {
       </section>
 
       <figure className="file">
-        <pre aria-label="The first lines of SKILL.md" tabIndex={0}>{skillTop}</pre>
+        <div className="file-card">
+          <pre aria-label="The first lines of SKILL.md" tabIndex={0}>{skillTop}</pre>
+        </div>
         <figcaption>The file you get.</figcaption>
       </figure>
+      </div>
 
       <section className="block" aria-labelledby="does">
         <h2 id="does">What it does</h2>

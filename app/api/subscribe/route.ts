@@ -60,7 +60,7 @@ export async function POST(request: Request) {
     return json({ ok: false, error: MESSAGES.form }, 400);
   }
 
-  if (honeypotTripped(body.company)) return json({ ok: false, error: MESSAGES.form }, 400);
+  if (honeypotTripped(body.hp_field_7)) return json({ ok: false, error: MESSAGES.form }, 400);
 
   const email = normalizeEmail(body.email);
   const handle = normalizeHandle(body.handle);

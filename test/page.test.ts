@@ -16,7 +16,11 @@ test("the note leads with the new headline and lede", () => {
 test("the form asks for email and X handle only, with the new button", () => {
   assert.match(gate, /name="email"/);
   assert.match(gate, /name="handle"/);
-  assert.doesNotMatch(gate, /Company website/);
+  // The only other field is the hidden honeypot.
+  assert.match(gate, /className="hp" aria-hidden="true"/);
+  assert.match(gate, /name="hp_field_7" type="text" tabIndex=\{-1\} autoComplete="off"/);
+  assert.doesNotMatch(gate, /name="(company|website|url)"/);
+  assert.match(gate, /hp_field_7: String/);
   assert.match(gate, /Get the skill/);
   assert.match(gate, /\/api\/subscribe/);
 });
