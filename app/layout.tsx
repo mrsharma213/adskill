@@ -30,9 +30,9 @@ const mark = localFont({
 });
 
 const SITE = "https://adskill.nik.co";
-const TITLE = "Turn one product into a week of ad creative";
+const TITLE = "My ad creative process. Yours free.";
 const DESCRIPTION =
-  "Free Grok Bot skill from Nik Sharma. The process for paid social ads: angles, hooks, a locked packshot, and a claims check.";
+  "A free Grok Bot skill from Nik Sharma for the Triple Whale webinar. The process my bot runs when we make ads.";
 const OG_IMAGE = `${SITE}/share/adskill.png`;
 const OG_ALT =
   "Turn one product into a week of ad creative. Free Grok Bot skill from Nik Sharma, for the Triple Whale webinar on December 16, 2026.";

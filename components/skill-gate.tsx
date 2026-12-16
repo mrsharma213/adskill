@@ -1,14 +1,13 @@
 "use client";
 
-import { useEffect, useId, useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { WEBINAR_GOOGLE, WEBINAR_ICS } from "@/lib/webinar";
 
 const UNLOCKED = "adskill.unlocked";
 
 type Phase = "form" | "loading" | "success" | "error";
 
-export function SkillGate({ id }: { id: string }) {
-  const reactId = useId();
+export function SkillGate({ id, compact = false }: { id: string; compact?: boolean }) {
   const emailId = `${id}-email`;
   const handleId = `${id}-handle`;
   const errorId = `${id}-error`;
@@ -44,7 +43,6 @@ export function SkillGate({ id }: { id: string }) {
         body: JSON.stringify({
           email: String(data.get("email") ?? ""),
           handle: String(data.get("handle") ?? ""),
-          company: String(data.get("company") ?? ""),
         }),
       });
       const payload = (await response.json().catch(() => null)) as { ok?: boolean; error?: string } | null;
@@ -85,8 +83,8 @@ export function SkillGate({ id }: { id: string }) {
   if (phase === "success") {
     return (
       <div className="success" role="status" id={`${id}-success`}>
-        <p className="success-lead">It is yours.</p>
-        <p>Save it as a new skill in Grok Bot, then ask: make ads for your brand using DTC ad creative engine.</p>
+        <p className="success-lead">It’s yours.</p>
+        <p>Save it as a new skill in Grok Bot, then say: make ads for your brand.</p>
         <div className="success-actions">
           <a className="button" href="/dtc-ad-creative-engine/SKILL.md" download="SKILL.md">
             Download SKILL.md
@@ -109,7 +107,7 @@ export function SkillGate({ id }: { id: string }) {
   }
 
   return (
-    <form className="gate" onSubmit={onSubmit} aria-label="Get the skill" aria-busy={phase === "loading"} noValidate={false}>
+    <form className={compact ? "gate gate-compact" : "gate"} onSubmit={onSubmit} aria-label="Get the skill" aria-busy={phase === "loading"} noValidate={false}>
       <div className="fields">
         <div>
           <label htmlFor={emailId}>Email</label>
@@ -140,16 +138,19 @@ export function SkillGate({ id }: { id: string }) {
           />
         </div>
       </div>
-      <div className="hp" aria-hidden="true">
-        <label htmlFor={`${reactId}-company`}>Company website</label>
-        <input id={`${reactId}-company`} name="company" type="text" tabIndex={-1} autoComplete="off" defaultValue="" />
-      </div>
       <button className="button" type="submit" disabled={phase === "loading"} data-cta="send">
-        {phase === "loading" ? "Sending" : "Send me the skill"}
+        {phase === "loading" ? "Sending" : "Get the skill"}
       </button>
       <p id={noteId} className="privacy">
-        Free. You&apos;ll also get my Sunday newsletter. Unsubscribe anytime.
+        Free. You’ll also get Limited Supply, my Sunday letter. Unsubscribe whenever.
       </p>
+      {compact ? null : (
+        <p className="fine">
+          <a href={WEBINAR_ICS} download="triple-whale-webinar.ics">
+            Add to calendar
+          </a>
+        </p>
+      )}
       {phase === "error" ? (
         <p id={errorId} className="form-error" role="alert">
           {error}
