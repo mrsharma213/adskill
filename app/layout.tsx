@@ -35,7 +35,7 @@ const DESCRIPTION =
   "A free Grok Bot skill from Nik Sharma for the Triple Whale webinar. The process my bot runs when we make ads.";
 const OG_IMAGE = `${SITE}/share/adskill.png`;
 const OG_ALT =
-  "Turn one product into a week of ad creative. Free Grok Bot skill from Nik Sharma, for the Triple Whale webinar on December 16, 2026.";
+  "My ad creative process. Yours free. Nik Sharma, nik.co. A free Grok Bot skill, Wed, Dec 16, 1pm ET, beside the top of its SKILL.md file.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE),
