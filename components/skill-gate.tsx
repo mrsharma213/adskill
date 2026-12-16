@@ -126,7 +126,7 @@ export function SkillGate({ id, compact = false }: { id: string; compact?: boole
         <p className="success-lead" id={id + "-success-lead"}>
           It’s yours.
         </p>
-        <p>Save it as a new skill in Grok Bot, then say: make ads for your brand.</p>
+        <p>Save it as a new skill in Moby by Triple Whale, then say: make ads for your brand.</p>
         <div className="success-actions">
           <a className="button" href="/dtc-ad-creative-engine/SKILL.md" download="SKILL.md">
             Download SKILL.md

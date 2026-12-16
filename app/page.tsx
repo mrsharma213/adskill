@@ -41,7 +41,7 @@ export default function Page() {
         </p>
         <h1 id="title">My ad creative process. Yours free.</h1>
         <p className="lede">
-          This is the skill my Grok Bot runs when we make ads. It’s free for everyone on the webinar with Maxx. Drop your email and X handle and it’s yours.
+          This is the skill I run when we make ads, ready for Moby by Triple Whale. It’s free for everyone on the webinar with Maxx. Drop your email and X handle and it’s yours.
         </p>
         <SkillGate id="hero" />
         <noscript>
@@ -69,13 +69,13 @@ export default function Page() {
 
       <section className="block qa" aria-label="Questions">
         <p>
-          <strong>What’s Grok Bot?</strong> The assistant I run my companies with. You save this as a skill and ask it to make ads.
+          <strong>What’s Moby by Triple Whale?</strong> Triple Whale’s AI agent. You save this as a skill and ask it to make ads.
         </p>
         <p>
           <strong>Is it free?</strong> Yes. The image or video tool you connect may cost money.
         </p>
         <p>
-          <strong>How do I install it?</strong> Ask Grok Bot to create a new skill and paste the file. Then say: make ads for your brand.
+          <strong>How do I install it?</strong> Ask Moby by Triple Whale to create a new skill and paste in the file. Then say: make ads for your brand.
         </p>
       </section>
 

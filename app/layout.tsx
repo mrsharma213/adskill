@@ -32,10 +32,10 @@ const mark = localFont({
 const SITE = "https://tw.nik.co";
 const TITLE = "My ad creative process. Yours free.";
 const DESCRIPTION =
-  "A free Grok Bot skill from Nik Sharma for the Triple Whale webinar. The process my bot runs when we make ads.";
+  "A free Moby by Triple Whale skill from Nik Sharma for the Triple Whale webinar. The process my bot runs when we make ads.";
 const OG_IMAGE = `${SITE}/share/adskill.png`;
 const OG_ALT =
-  "My ad creative process. Yours free. Nik Sharma, nik.co. A free Grok Bot skill, Wed, Dec 16, 1pm ET, beside the top of its SKILL.md file.";
+  "My ad creative process. Yours free. Nik Sharma, nik.co. A free Moby by Triple Whale skill, Wed, Dec 16, 1pm ET, beside the top of its SKILL.md file.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE),
